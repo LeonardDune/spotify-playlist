@@ -68,6 +68,7 @@ details summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;alig
     <summary>Instellingen</summary>
     <label for="cid">Spotify Client ID</label>
     <input id="cid" autocomplete="off" spellcheck="false">
+    <div class="row"><button id="bewaar">Bewaar Client ID</button></div>
     <p class="mute">Alleen de Client ID, geen secret. Wordt alleen in deze browser bewaard.</p>
     <label>Redirect URI voor het Spotify-dashboard</label>
     <p><code id="ruri"></code></p>
@@ -95,7 +96,9 @@ let found=[],spec=null;
 
 $('ruri').textContent=REDIRECT;
 $('cid').value=store.get('sp_cid')||'';
-$('cid').addEventListener('change',()=>store.set('sp_cid',$('cid').value.trim()));
+const saveCid=()=>store.set('sp_cid',$('cid').value.trim());
+$('cid').addEventListener('input',saveCid);
+$('bewaar').addEventListener('click',()=>{saveCid();status($('cid').value.trim()?'Client ID bewaard.':'Client ID is leeg.')});
 $('kopieer').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(REDIRECT);status('Redirect URI gekopieerd.')}catch(e){status('Kopiëren lukte niet; selecteer de tekst handmatig.')}});
 $('uitlog').addEventListener('click',()=>{store.del('sp_tok');status('Uitgelogd.')});
 $('wis').addEventListener('click',()=>{$('lijst').value='';sess.del('sp_lijst');$('resSec').hidden=true;status('')});
