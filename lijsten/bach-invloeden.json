@@ -1,0 +1,24 @@
+{
+  "name": "Wie Bach vormden",
+  "description": "Werken van componisten die Bach aantoonbaar bestudeerde, kopieerde of bewerkte. Chronologisch op geboortejaar.",
+  "public": false,
+  "items": [
+    {"composer": "Giovanni Legrenzi", "work": "La Cetra, sonate", "query": "Legrenzi La Cetra sonata", "match_terms": []},
+    {"composer": "Johann Adam Reincken", "work": "An Wasserflüssen Babylon", "query": "Reincken An Wasserflüssen Babylon", "match_terms": ["Babylon"]},
+    {"composer": "Johann Adam Reincken", "work": "Hortus musicus", "query": "Reincken Hortus musicus", "match_terms": ["Hortus"]},
+    {"composer": "Dieterich Buxtehude", "work": "Ciacona BuxWV 160", "query": "Buxtehude Ciacona BuxWV 160", "match_terms": ["160"]},
+    {"composer": "Dieterich Buxtehude", "work": "Praeludium BuxWV 137", "query": "Buxtehude Praeludium BuxWV 137", "match_terms": ["137"]},
+    {"composer": "Johann Pachelbel", "work": "Hexachordum Apollinis", "query": "Pachelbel Hexachordum Apollinis", "match_terms": ["Hexachordum"]},
+    {"composer": "Arcangelo Corelli", "work": "Triosonate op. 3 nr. 4 in b-klein", "query": "Corelli Sonata Op. 3 No. 4", "match_terms": ["3"]},
+    {"composer": "Georg Böhm", "work": "Vater unser im Himmelreich", "query": "Georg Böhm Vater unser im Himmelreich", "composer_match": "Bohm", "match_terms": ["Vater unser"]},
+    {"composer": "Giuseppe Torelli", "work": "Concerto", "query": "Torelli concerto", "match_terms": []},
+    {"composer": "Nicolas de Grigny", "work": "Livre d'orgue", "query": "Grigny Livre d'orgue", "match_terms": []},
+    {"composer": "Tomaso Albinoni", "work": "Triosonate op. 1 nr. 8", "query": "Albinoni Sonata Op. 1 No. 8", "match_terms": []},
+    {"composer": "Alessandro Marcello", "work": "Hoboconcert in d-klein", "query": "Alessandro Marcello oboe concerto D minor", "match_terms": []},
+    {"composer": "Antonio Vivaldi", "work": "Concerto op. 3 nr. 8, RV 522", "query": "Vivaldi Concerto RV 522", "match_terms": ["522"]},
+    {"composer": "Antonio Vivaldi", "work": "Concerto op. 3 nr. 9, RV 230", "query": "Vivaldi Concerto RV 230", "match_terms": ["230"]},
+    {"composer": "Benedetto Marcello", "work": "Concerto op. 1", "query": "Benedetto Marcello concerto", "match_terms": []},
+    {"composer": "Georg Philipp Telemann", "work": "Vioolconcert", "query": "Telemann violin concerto", "match_terms": []},
+    {"composer": "Johann Ernst von Sachsen-Weimar", "work": "Vioolconcert", "query": "Johann Ernst Sachsen-Weimar violin concerto", "composer_match": "Johann Ernst", "match_terms": []}
+  ]
+}

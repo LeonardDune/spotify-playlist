@@ -109,6 +109,9 @@ if(location.hash.startsWith('#lijst=')){
   try{const txt=b64urlDecode(location.hash.slice(7));JSON.parse(txt);$('lijst').value=txt;sess.set('sp_lijst',txt)}
   catch(e){status('De lijst in de link kon niet gelezen worden.')}
   history.replaceState(null,'',REDIRECT);
+}else if(/^#bestand=[a-z0-9-]+$/.test(location.hash)){
+  const naam=location.hash.slice(9);history.replaceState(null,'',REDIRECT);
+  fetch('lijsten/'+naam+'.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw 0;return r.text()}).then(txt=>{JSON.parse(txt);$('lijst').value=txt;sess.set('sp_lijst',txt);status('Lijst "'+naam+'" geladen.')}).catch(()=>status('Lijst "'+naam+'" niet gevonden.'));
 }else if(sess.get('sp_lijst')){$('lijst').value=sess.get('sp_lijst')}
 $('lijst').addEventListener('input',()=>sess.set('sp_lijst',$('lijst').value));
 

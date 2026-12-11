@@ -1,0 +1,644 @@
+{
+ "name": "Kerst zonder Sky Radio",
+ "description": "Klassiek en jazz voor kerst: van Gaudete en Corelli via Bach, Messiaen en Pärt tot Ellington, Miles Davis, Blue Note en Scandinavische jazz. Geen poprepertoire.",
+ "public": false,
+ "items": [
+  {
+   "composer": "Piae Cantiones",
+   "work": "Gaudete",
+   "query": "Gaudete King's Singers",
+   "match_terms": [
+    "Gaudete"
+   ],
+   "composer_match": "King's Singers"
+  },
+  {
+   "composer": "Traditioneel",
+   "work": "Coventry Carol",
+   "query": "Coventry Carol King's College Cambridge",
+   "match_terms": [
+    "Coventry"
+   ],
+   "composer_match": "King's College"
+  },
+  {
+   "composer": "Tomás Luis de Victoria",
+   "work": "O magnum mysterium",
+   "query": "Victoria O magnum mysterium",
+   "match_terms": [
+    "magnum"
+   ]
+  },
+  {
+   "composer": "Giovanni Pierluigi da Palestrina",
+   "work": "Hodie Christus natus est",
+   "query": "Palestrina Hodie Christus natus est",
+   "match_terms": [
+    "Hodie"
+   ]
+  },
+  {
+   "composer": "Jan Pieterszoon Sweelinck",
+   "work": "Hodie Christus natus est",
+   "query": "Sweelinck Hodie Christus natus est",
+   "match_terms": [
+    "Hodie"
+   ]
+  },
+  {
+   "composer": "Giovanni Gabrieli",
+   "work": "O magnum mysterium",
+   "query": "Gabrieli O magnum mysterium",
+   "match_terms": [
+    "magnum"
+   ]
+  },
+  {
+   "composer": "Michael Praetorius",
+   "work": "Es ist ein Ros entsprungen",
+   "query": "Praetorius Es ist ein Ros entsprungen",
+   "match_terms": [
+    "Ros"
+   ]
+  },
+  {
+   "composer": "Heinrich Schütz",
+   "work": "Weihnachtshistorie SWV 435",
+   "query": "Schütz Weihnachtshistorie SWV 435",
+   "match_terms": [
+    "Weihnacht"
+   ],
+   "composer_match": "Schutz"
+  },
+  {
+   "composer": "Marc-Antoine Charpentier",
+   "work": "Messe de minuit pour Noël, Kyrie",
+   "query": "Charpentier Messe de minuit Kyrie",
+   "match_terms": [
+    "minuit"
+   ]
+  },
+  {
+   "composer": "Dieterich Buxtehude",
+   "work": "In dulci jubilo BuxWV 52",
+   "query": "Buxtehude In dulci jubilo",
+   "match_terms": [
+    "dulci"
+   ]
+  },
+  {
+   "composer": "Giuseppe Torelli",
+   "work": "Concerto grosso op. 8 nr. 6",
+   "query": "Torelli Concerto grosso Op. 8 No. 6 Christmas",
+   "match_terms": [
+    "8"
+   ]
+  },
+  {
+   "composer": "Arcangelo Corelli",
+   "work": "Concerto grosso op. 6 nr. 8, Pastorale",
+   "query": "Corelli Concerto grosso Op. 6 No. 8 Pastorale",
+   "match_terms": [
+    "Pastorale"
+   ]
+  },
+  {
+   "composer": "Francesco Manfredini",
+   "work": "Concerto grosso op. 3 nr. 12, Pastorale",
+   "query": "Manfredini Concerto grosso Op. 3 No. 12 Pastorale",
+   "match_terms": [
+    "12"
+   ]
+  },
+  {
+   "composer": "Pietro Locatelli",
+   "work": "Concerto grosso op. 1 nr. 8",
+   "query": "Locatelli Concerto grosso Op. 1 No. 8 Christmas",
+   "match_terms": [
+    "8"
+   ]
+  },
+  {
+   "composer": "Johann Sebastian Bach",
+   "work": "Weihnachtsoratorium, Jauchzet, frohlocket",
+   "query": "Bach Weihnachtsoratorium Jauchzet frohlocket",
+   "match_terms": [
+    "Jauchzet"
+   ]
+  },
+  {
+   "composer": "Johann Sebastian Bach",
+   "work": "Weihnachtsoratorium, Sinfonia (deel II)",
+   "query": "Bach Christmas Oratorio Sinfonia BWV 248",
+   "match_terms": [
+    "Sinfonia"
+   ]
+  },
+  {
+   "composer": "Johann Sebastian Bach",
+   "work": "In dulci jubilo BWV 608",
+   "query": "Bach In dulci jubilo BWV 608",
+   "match_terms": [
+    "608"
+   ]
+  },
+  {
+   "composer": "Johann Sebastian Bach",
+   "work": "Canonische variaties Vom Himmel hoch BWV 769",
+   "query": "Bach Vom Himmel hoch BWV 769",
+   "match_terms": [
+    "769"
+   ]
+  },
+  {
+   "composer": "Johann Sebastian Bach",
+   "work": "Magnificat BWV 243, Magnificat anima mea",
+   "query": "Bach Magnificat BWV 243",
+   "match_terms": [
+    "243"
+   ]
+  },
+  {
+   "composer": "Georg Friedrich Händel",
+   "work": "Messiah, Pifa (Pastoral Symphony)",
+   "query": "Handel Messiah Pifa Pastoral Symphony",
+   "match_terms": [
+    "Pifa"
+   ],
+   "composer_match": "Handel"
+  },
+  {
+   "composer": "Georg Friedrich Händel",
+   "work": "Messiah, For unto us a child is born",
+   "query": "Handel Messiah For unto us a child is born",
+   "match_terms": [
+    "unto us"
+   ],
+   "composer_match": "Handel"
+  },
+  {
+   "composer": "Louis-Claude Daquin",
+   "work": "Noël X",
+   "query": "Daquin Noel X",
+   "match_terms": [
+    "X"
+   ]
+  },
+  {
+   "composer": "Leopold Mozart",
+   "work": "Musikalische Schlittenfahrt",
+   "query": "Leopold Mozart Schlittenfahrt",
+   "match_terms": [
+    "Schlittenfahrt"
+   ],
+   "composer_match": "Mozart"
+  },
+  {
+   "composer": "Felix Mendelssohn",
+   "work": "Vom Himmel hoch",
+   "query": "Mendelssohn Vom Himmel hoch Kantate",
+   "match_terms": [
+    "Himmel"
+   ]
+  },
+  {
+   "composer": "Hector Berlioz",
+   "work": "L'enfance du Christ, L'adieu des bergers",
+   "query": "Berlioz L'enfance du Christ adieu des bergers",
+   "match_terms": [
+    "bergers"
+   ]
+  },
+  {
+   "composer": "Adolphe Adam",
+   "work": "Minuit, chrétiens",
+   "query": "Adam Minuit chrétiens",
+   "match_terms": [
+    "Minuit"
+   ]
+  },
+  {
+   "composer": "Peter Cornelius",
+   "work": "Weihnachtslieder op. 8, Die Könige",
+   "query": "Cornelius Die Könige Weihnachtslieder",
+   "match_terms": [
+    "nige"
+   ]
+  },
+  {
+   "composer": "Franz Liszt",
+   "work": "Weihnachtsbaum",
+   "query": "Liszt Weihnachtsbaum",
+   "match_terms": [
+    "Weihnachtsbaum"
+   ]
+  },
+  {
+   "composer": "Camille Saint-Saëns",
+   "work": "Oratorio de Noël",
+   "query": "Saint-Saens Oratorio de Noel",
+   "match_terms": [
+    "Noel"
+   ],
+   "composer_match": "Saint-Saens"
+  },
+  {
+   "composer": "Josef Rheinberger",
+   "work": "Der Stern von Bethlehem",
+   "query": "Rheinberger Der Stern von Bethlehem",
+   "match_terms": [
+    "Stern"
+   ]
+  },
+  {
+   "composer": "Pjotr Iljitsj Tsjaikovski",
+   "work": "De notenkraker, Wals van de sneeuwvlokken",
+   "query": "Tchaikovsky Nutcracker Waltz of the Snowflakes",
+   "match_terms": [
+    "Snowflakes"
+   ],
+   "composer_match": "Tchaikovsky"
+  },
+  {
+   "composer": "Pjotr Iljitsj Tsjaikovski",
+   "work": "De notenkraker, Pas de deux",
+   "query": "Tchaikovsky Nutcracker Pas de deux",
+   "match_terms": [
+    "Pas de deux"
+   ],
+   "composer_match": "Tchaikovsky"
+  },
+  {
+   "composer": "Engelbert Humperdinck",
+   "work": "Hänsel und Gretel, Abendsegen",
+   "query": "Humperdinck Hänsel und Gretel Abendsegen",
+   "match_terms": [
+    "Abend"
+   ]
+  },
+  {
+   "composer": "Gustav Holst",
+   "work": "In the Bleak Midwinter",
+   "query": "Holst In the Bleak Midwinter",
+   "match_terms": [
+    "Midwinter"
+   ]
+  },
+  {
+   "composer": "Jean Sibelius",
+   "work": "Giv mig ej glans, ej guld, ej prakt op. 1",
+   "query": "Sibelius Giv mig ej glans",
+   "match_terms": [
+    "glans"
+   ]
+  },
+  {
+   "composer": "Max Reger",
+   "work": "Weihnachten op. 145 nr. 3",
+   "query": "Reger Weihnachten Op. 145",
+   "match_terms": [
+    "Weihnachten"
+   ]
+  },
+  {
+   "composer": "Ralph Vaughan Williams",
+   "work": "Fantasia on Christmas Carols",
+   "query": "Vaughan Williams Fantasia on Christmas Carols",
+   "match_terms": [
+    "Fantasia"
+   ],
+   "composer_match": "Vaughan Williams"
+  },
+  {
+   "composer": "Peter Warlock",
+   "work": "Bethlehem Down",
+   "query": "Warlock Bethlehem Down",
+   "match_terms": [
+    "Bethlehem"
+   ]
+  },
+  {
+   "composer": "Olivier Messiaen",
+   "work": "La Nativité du Seigneur, Dieu parmi nous",
+   "query": "Messiaen La Nativite du Seigneur Dieu parmi nous",
+   "match_terms": [
+    "Dieu parmi nous"
+   ]
+  },
+  {
+   "composer": "Ottorino Respighi",
+   "work": "Lauda per la Natività del Signore",
+   "query": "Respighi Lauda per la Nativita del Signore",
+   "match_terms": [
+    "Lauda"
+   ]
+  },
+  {
+   "composer": "Benjamin Britten",
+   "work": "A Ceremony of Carols, This little Babe",
+   "query": "Britten Ceremony of Carols This little Babe",
+   "match_terms": [
+    "little Babe"
+   ]
+  },
+  {
+   "composer": "Herbert Howells",
+   "work": "A Spotless Rose",
+   "query": "Howells A Spotless Rose",
+   "match_terms": [
+    "Spotless"
+   ]
+  },
+  {
+   "composer": "Francis Poulenc",
+   "work": "Quatre motets pour le temps de Noël, O magnum mysterium",
+   "query": "Poulenc O magnum mysterium motets Noel",
+   "match_terms": [
+    "magnum"
+   ]
+  },
+  {
+   "composer": "Arthur Honegger",
+   "work": "Une cantate de Noël",
+   "query": "Honegger Une cantate de Noel",
+   "match_terms": [
+    "cantate"
+   ]
+  },
+  {
+   "composer": "John Tavener",
+   "work": "The Lamb",
+   "query": "Tavener The Lamb",
+   "match_terms": [
+    "Lamb"
+   ]
+  },
+  {
+   "composer": "Arvo Pärt",
+   "work": "Magnificat",
+   "query": "Arvo Pärt Magnificat",
+   "match_terms": [
+    "Magnificat"
+   ],
+   "composer_match": "Part"
+  },
+  {
+   "composer": "Morten Lauridsen",
+   "work": "O magnum mysterium",
+   "query": "Lauridsen O magnum mysterium",
+   "match_terms": [
+    "magnum"
+   ]
+  },
+  {
+   "composer": "Charlie Parker",
+   "work": "White Christmas (live, 1948)",
+   "query": "Charlie Parker White Christmas",
+   "match_terms": [
+    "White Christmas"
+   ]
+  },
+  {
+   "composer": "Louis Armstrong",
+   "work": "Cool Yule",
+   "query": "Louis Armstrong Cool Yule",
+   "match_terms": [
+    "Cool Yule"
+   ]
+  },
+  {
+   "composer": "Lambert, Hendricks & Ross",
+   "work": "Deck Us All with Boston Charlie",
+   "query": "Lambert Hendricks Ross Deck Us All with Boston Charlie",
+   "match_terms": [
+    "Boston Charlie"
+   ],
+   "composer_match": "Lambert"
+  },
+  {
+   "composer": "Duke Ellington",
+   "work": "The Nutcracker Suite, Sugar Rum Cherry",
+   "query": "Duke Ellington Sugar Rum Cherry",
+   "match_terms": [
+    "Sugar Rum"
+   ],
+   "composer_match": "Ellington"
+  },
+  {
+   "composer": "Duke Ellington",
+   "work": "The Nutcracker Suite, Dance of the Floreadores",
+   "query": "Duke Ellington Dance of the Floreadores",
+   "match_terms": [
+    "Floreadores"
+   ],
+   "composer_match": "Ellington"
+  },
+  {
+   "composer": "Stan Kenton",
+   "work": "A Merry Christmas!",
+   "query": "Stan Kenton A Merry Christmas",
+   "match_terms": [
+    "Christmas"
+   ],
+   "composer_match": "Kenton"
+  },
+  {
+   "composer": "Ramsey Lewis Trio",
+   "work": "Sound of Christmas",
+   "query": "Ramsey Lewis Sound of Christmas",
+   "match_terms": [
+    "Christmas"
+   ],
+   "composer_match": "Ramsey Lewis"
+  },
+  {
+   "composer": "Miles Davis & Bob Dorough",
+   "work": "Blue Xmas (To Whom It May Concern)",
+   "query": "Miles Davis Blue Xmas",
+   "match_terms": [
+    "Blue Xmas"
+   ],
+   "composer_match": "Miles Davis"
+  },
+  {
+   "composer": "Jimmy McGriff",
+   "work": "Christmas With McGriff",
+   "query": "Jimmy McGriff Christmas",
+   "match_terms": [
+    "Christmas"
+   ],
+   "composer_match": "McGriff"
+  },
+  {
+   "composer": "Bill Evans",
+   "work": "Santa Claus Is Coming to Town (Trio '64)",
+   "query": "Bill Evans Santa Claus Is Coming to Town Trio 64",
+   "match_terms": [
+    "Santa Claus"
+   ],
+   "composer_match": "Bill Evans"
+  },
+  {
+   "composer": "Jimmy Smith",
+   "work": "God Rest Ye Merry Gentlemen (Christmas '64)",
+   "query": "Jimmy Smith God Rest Ye Merry Gentlemen",
+   "match_terms": [
+    "God Rest"
+   ],
+   "composer_match": "Jimmy Smith"
+  },
+  {
+   "composer": "Bobby Timmons",
+   "work": "Holiday Soul",
+   "query": "Bobby Timmons Holiday Soul",
+   "match_terms": [
+    "Holiday Soul"
+   ],
+   "composer_match": "Timmons"
+  },
+  {
+   "composer": "Don Patterson",
+   "work": "Holiday Soul",
+   "query": "Don Patterson Holiday Soul",
+   "match_terms": [
+    "Holiday Soul"
+   ],
+   "composer_match": "Patterson"
+  },
+  {
+   "composer": "Vince Guaraldi Trio",
+   "work": "Christmas Time Is Here",
+   "query": "Vince Guaraldi Christmas Time Is Here",
+   "match_terms": [
+    "Christmas Time Is Here"
+   ],
+   "composer_match": "Guaraldi"
+  },
+  {
+   "composer": "Vince Guaraldi Trio",
+   "work": "Skating",
+   "query": "Vince Guaraldi Skating Charlie Brown Christmas",
+   "match_terms": [
+    "Skating"
+   ],
+   "composer_match": "Guaraldi"
+  },
+  {
+   "composer": "Vince Guaraldi Trio",
+   "work": "O Tannenbaum",
+   "query": "Vince Guaraldi O Tannenbaum",
+   "match_terms": [
+    "Tannenbaum"
+   ],
+   "composer_match": "Guaraldi"
+  },
+  {
+   "composer": "Kenny Burrell",
+   "work": "Have Yourself a Soulful Little Christmas",
+   "query": "Kenny Burrell Have Yourself a Soulful Little Christmas",
+   "match_terms": [
+    "Soulful"
+   ],
+   "composer_match": "Burrell"
+  },
+  {
+   "composer": "Jan Johansson",
+   "work": "Jul på svenska",
+   "query": "Jan Johansson Jul på svenska",
+   "match_terms": [
+    "Jul"
+   ],
+   "composer_match": "Johansson"
+  },
+  {
+   "composer": "Duke Pearson",
+   "work": "Merry Ole Soul",
+   "query": "Duke Pearson Merry Ole Soul",
+   "match_terms": [
+    "Merry Ole Soul"
+   ],
+   "composer_match": "Pearson"
+  },
+  {
+   "composer": "Wynton Marsalis",
+   "work": "Crescent City Christmas Card",
+   "query": "Wynton Marsalis Crescent City Christmas Card",
+   "match_terms": [
+    "Christmas"
+   ],
+   "composer_match": "Marsalis"
+  },
+  {
+   "composer": "Joe Pass",
+   "work": "Six String Santa",
+   "query": "Joe Pass Six String Santa",
+   "match_terms": [
+    "Santa"
+   ],
+   "composer_match": "Joe Pass"
+  },
+  {
+   "composer": "Oscar Peterson",
+   "work": "An Oscar Peterson Christmas",
+   "query": "Oscar Peterson Christmas",
+   "match_terms": [
+    "Christmas"
+   ],
+   "composer_match": "Peterson"
+  },
+  {
+   "composer": "Dave Brubeck",
+   "work": "A Dave Brubeck Christmas",
+   "query": "Dave Brubeck Christmas",
+   "match_terms": [
+    "Christmas"
+   ],
+   "composer_match": "Brubeck"
+  },
+  {
+   "composer": "Bugge Wesseltoft",
+   "work": "It's Snowing on My Piano",
+   "query": "Bugge Wesseltoft It's Snowing on My Piano",
+   "match_terms": [
+    "Snowing"
+   ],
+   "composer_match": "Wesseltoft"
+  },
+  {
+   "composer": "Eddie Higgins",
+   "work": "Christmas Songs",
+   "query": "Eddie Higgins Christmas",
+   "match_terms": [
+    "Christmas"
+   ],
+   "composer_match": "Higgins"
+  },
+  {
+   "composer": "Dianne Reeves",
+   "work": "Christmas Time Is Here",
+   "query": "Dianne Reeves Christmas Time Is Here",
+   "match_terms": [
+    "Christmas"
+   ],
+   "composer_match": "Reeves"
+  },
+  {
+   "composer": "Nils Landgren",
+   "work": "Christmas with My Friends",
+   "query": "Nils Landgren Christmas with My Friends",
+   "match_terms": [
+    "Christmas"
+   ],
+   "composer_match": "Landgren"
+  },
+  {
+   "composer": "Béla Fleck and the Flecktones",
+   "work": "Jingle All the Way",
+   "query": "Bela Fleck Flecktones Jingle All the Way",
+   "match_terms": [
+    "Jingle All the Way"
+   ],
+   "composer_match": "Fleck"
+  }
+ ]
+}
