@@ -98,7 +98,7 @@ $('ruri').textContent=REDIRECT;
 $('cid').value=store.get('sp_cid')||'';
 const saveCid=()=>store.set('sp_cid',$('cid').value.trim());
 $('cid').addEventListener('input',saveCid);
-$('bewaar').addEventListener('click',()=>{saveCid();status($('cid').value.trim()?'Client ID bewaard.':'Client ID is leeg.')});
+$('bewaar').addEventListener('click',()=>{saveCid();const b=$('bewaar');b.textContent=$('cid').value.trim()?'Bewaard':'Client ID is leeg';setTimeout(()=>{b.textContent='Bewaar Client ID'},2000)});
 $('kopieer').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(REDIRECT);status('Redirect URI gekopieerd.')}catch(e){status('Kopiëren lukte niet; selecteer de tekst handmatig.')}});
 $('uitlog').addEventListener('click',()=>{store.del('sp_tok');status('Uitgelogd.')});
 $('wis').addEventListener('click',()=>{$('lijst').value='';sess.del('sp_lijst');$('resSec').hidden=true;status('')});
