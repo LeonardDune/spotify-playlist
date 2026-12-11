@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Playlist uit lijst</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#dff1f7,#06222e);--card:light-dark(#ffffff,#0c3242);--ink:light-dark(#06222e,#e6f3f8);--mute:light-dark(#3d5f6c,#9bbcc8);--line:light-dark(#b9dbe6,#1d4d60);--acc:#ff2e7e;--ok:light-dark(#0b6b3a,#5fd39a);--bad:light-dark(#a3122a,#ff8fa3)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+main{max-width:760px;margin:0 auto;padding:28px 16px 64px}
+h1{font:600 clamp(32px,7vw,48px)/1.05 "Space Grotesk",sans-serif;margin:0 0 8px}
+h2{font:600 20px/1.2 "Space Grotesk",sans-serif;margin:0 0 10px}
+p{margin:0 0 12px}.mute{color:var(--mute);font-size:14px}
+section{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;margin-top:16px}
+label{display:block;font-weight:600;margin:10px 0 4px}
+input,textarea{width:100%;font:16px/1.4 ui-monospace,Menlo,monospace;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:10px}
+textarea{min-height:180px;resize:vertical}
+button{font:600 16px Inter,sans-serif;min-height:44px;padding:0 18px;border-radius:999px;border:0;background:var(--acc);color:#fff;cursor:pointer}
+button.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
+button:disabled{opacity:.5;cursor:default}
+button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:12px}
+code{overflow-wrap:anywhere;font-size:14px}
+a{color:inherit}
+details summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center}
+</style>
+</head>
+<body>
+<main>
+<h1>Playlist uit lijst</h1>
+<p class="mute">Zet een onderzochte lijst met werken om in een Spotify-playlist. Alles gebeurt in deze browser.</p>
+
+<style>
+#status{font-weight:600;min-height:1.5em}
+.items{list-style:none;margin:0;padding:0}
+.items li{display:grid;grid-template-columns:28px minmax(0,1fr);gap:8px;padding:10px 0;border-top:1px solid var(--line)}
+.items li:first-child{border-top:0}
+.items input{width:22px;height:22px;margin-top:2px}
+.w{font-weight:600}.t{font-size:14px;color:var(--mute)}.t.no{color:var(--bad)}.t a{color:var(--ok)}
+.result{font:600 18px/1.4 "Space Grotesk",sans-serif}
+</style>
+<section id="lijstSec">
+  <h2>Lijst</h2>
+  <p class="mute">Plak de JSON uit Claude, of open deze pagina via een link met de lijst erin.</p>
+  <textarea id="lijst" spellcheck="false" aria-label="Lijst als JSON"></textarea>
+  <div class="row">
+    <button id="zoek">Zoek tracks</button>
+    <button class="ghost" id="wis">Wis</button>
+  </div>
+  <p id="status" role="status" aria-live="polite"></p>
+</section>
+
+<section id="resSec" hidden>
+  <h2 id="plNaam">Gevonden</h2>
+  <p class="mute">Vink uit wat er niet in moet.</p>
+  <ul class="items" id="items"></ul>
+  <div class="row"><button id="maak">Playlist aanmaken</button></div>
+  <p class="result" id="result"></p>
+</section>
+
+<section>
+  <details id="inst">
+    <summary>Instellingen</summary>
+    <label for="cid">Spotify Client ID</label>
+    <input id="cid" autocomplete="off" spellcheck="false">
+    <p class="mute">Alleen de Client ID, geen secret. Wordt alleen in deze browser bewaard.</p>
+    <label>Redirect URI voor het Spotify-dashboard</label>
+    <p><code id="ruri"></code></p>
+    <div class="row">
+      <button class="ghost" id="kopieer">Kopieer redirect URI</button>
+      <button class="ghost" id="uitlog">Uitloggen</button>
+    </div>
+  </details>
+</section>
+
+<p class="mute" style="margin-top:20px">Zoekresultaten en playlists komen van <a href="https://open.spotify.com" rel="noopener">Spotify</a>. Werkt met een Spotify Personal app; de eigenaar van de app heeft Premium nodig.</p>
+</main>
+
+<script>
+{
+const API='https://api.spotify.com/v1',AUTH='https://accounts.spotify.com/authorize',TOKEN='https://accounts.spotify.com/api/token';
+const REDIRECT=location.origin+location.pathname;
+const $=id=>document.getElementById(id);
+const store={get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}},del(k){try{localStorage.removeItem(k)}catch(e){}}};
+const sess={get(k){try{return sessionStorage.getItem(k)}catch(e){return null}},set(k,v){try{sessionStorage.setItem(k,v)}catch(e){}},del(k){try{sessionStorage.removeItem(k)}catch(e){}}};
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const norm=s=>String(s||'').normalize('NFKD').replace(/[̀-ͯ]/g,'').toLowerCase();
+const status=t=>{$('status').textContent=t};
+let found=[],spec=null;
+
+$('ruri').textContent=REDIRECT;
+$('cid').value=store.get('sp_cid')||'';
+$('cid').addEventListener('change',()=>store.set('sp_cid',$('cid').value.trim()));
+$('kopieer').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(REDIRECT);status('Redirect URI gekopieerd.')}catch(e){status('Kopiëren lukte niet; selecteer de tekst handmatig.')}});
+$('uitlog').addEventListener('click',()=>{store.del('sp_tok');status('Uitgelogd.')});
+$('wis').addEventListener('click',()=>{$('lijst').value='';sess.del('sp_lijst');$('resSec').hidden=true;status('')});
+
+// ---- lijst uit #lijst=<base64url> of sessionStorage
+function b64urlDecode(s){s=s.replace(/-/g,'+').replace(/_/g,'/');while(s.length%4)s+='=';const b=atob(s);return new TextDecoder().decode(Uint8Array.from(b,c=>c.charCodeAt(0)))}
+if(location.hash.startsWith('#lijst=')){
+  try{const txt=b64urlDecode(location.hash.slice(7));JSON.parse(txt);$('lijst').value=txt;sess.set('sp_lijst',txt)}
+  catch(e){status('De lijst in de link kon niet gelezen worden.')}
+  history.replaceState(null,'',REDIRECT);
+}else if(sess.get('sp_lijst')){$('lijst').value=sess.get('sp_lijst')}
+$('lijst').addEventListener('input',()=>sess.set('sp_lijst',$('lijst').value));
+
+function parseSpec(){
+  let s;try{s=JSON.parse($('lijst').value)}catch(e){throw new Error('De lijst is geen geldige JSON.')}
+  if(!s||!Array.isArray(s.items)||!s.items.length||!s.name)throw new Error('De lijst mist "name" of "items".');
+  for(const it of s.items)if(!it.query||!it.composer||!it.work)throw new Error('Elk item heeft composer, work en query nodig.');
+  return s;
+}
+const scopesFor=s=>s&&s.public?['playlist-modify-public']:['playlist-modify-private'];
+
+// ---- OAuth PKCE
+function rnd(n){const a=new Uint8Array(n);crypto.getRandomValues(a);return btoa(String.fromCharCode(...a)).replace(/[+/=]/g,'').slice(0,n)}
+async function challenge(v){const d=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(v));return btoa(String.fromCharCode(...new Uint8Array(d))).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'')}
+async function login(scopes){
+  const cid=$('cid').value.trim();
+  if(!cid){$('inst').open=true;throw new Error('Vul eerst je Spotify Client ID in bij Instellingen.')}
+  const v=rnd(96),st=rnd(24);
+  sess.set('sp_ver',v);sess.set('sp_state',st);sess.set('sp_scopes',scopes.join(' '));sess.set('sp_auto','1');
+  location.href=AUTH+'?'+new URLSearchParams({client_id:cid,response_type:'code',redirect_uri:REDIRECT,code_challenge_method:'S256',code_challenge:await challenge(v),state:st,scope:scopes.join(' ')});
+  await new Promise(()=>{});
+}
+async function tokenReq(body){
+  const r=await fetch(TOKEN,{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams(body)});
+  if(!r.ok)throw new Error('Tokenaanvraag mislukt ('+r.status+').');
+  const t=await r.json();t.expires_at=Date.now()+((t.expires_in||3600)-60)*1000;return t;
+}
+async function handleCallback(){
+  const q=new URLSearchParams(location.search);
+  if(!q.has('code')&&!q.has('error'))return false;
+  history.replaceState(null,'',REDIRECT);
+  if(q.get('error'))throw new Error('Spotify-login geweigerd: '+q.get('error'));
+  if(q.get('state')!==sess.get('sp_state'))throw new Error('Login klopt niet (state). Probeer opnieuw.');
+  const t=await tokenReq({grant_type:'authorization_code',code:q.get('code'),redirect_uri:REDIRECT,client_id:store.get('sp_cid'),code_verifier:sess.get('sp_ver')});
+  t.scopes=(sess.get('sp_scopes')||'').split(' ');
+  store.set('sp_tok',JSON.stringify(t));sess.del('sp_ver');sess.del('sp_state');
+  return true;
+}
+async function getToken(scopes,force){
+  let t=null;try{t=JSON.parse(store.get('sp_tok')||'null')}catch(e){}
+  if(t&&!scopes.every(s=>(t.scopes||[]).includes(s)))t=null;
+  if(t&&!force&&t.expires_at>Date.now())return t;
+  if(t&&t.refresh_token){
+    try{const n=await tokenReq({grant_type:'refresh_token',refresh_token:t.refresh_token,client_id:store.get('sp_cid')});n.refresh_token=n.refresh_token||t.refresh_token;n.scopes=t.scopes;store.set('sp_tok',JSON.stringify(n));return n}catch(e){}
+  }
+  return login(scopes);
+}
+
+// ---- API
+class Quota extends Error{}
+async function api(method,path,{params,body,scopes}={}){
+  let tok=await getToken(scopes),reauth=true;
+  const url=API+path+(params?'?'+new URLSearchParams(params):'');
+  for(let a=0;a<4;a++){
+    let r;
+    try{r=await fetch(url,{method,headers:{Authorization:'Bearer '+tok.access_token,'Content-Type':'application/json'},body:body?JSON.stringify(body):undefined})}
+    catch(e){throw new Error('Geen verbinding met Spotify.')}
+    if(r.ok){const txt=await r.text();return txt?JSON.parse(txt):{}}
+    let p={};try{p=await r.json()}catch(e){}
+    const err=(p&&p.error)||{},reason=(typeof err==='object'&&err.reason)||p.reason;
+    if(r.status===401&&reauth){reauth=false;tok=await getToken(scopes,true);continue}
+    if(r.status===429){
+      if(reason==='QUOTA_EXCEEDED')throw new Quota('Quotum overschreden. Gestopt; probeer het later opnieuw.');
+      if(a<3){await new Promise(res=>setTimeout(res,Math.min(+(r.headers.get('Retry-After')||5),120)*1000));continue}
+      throw new Error('Spotify blijft te veel verzoeken melden (429).');
+    }
+    if(r.status===403)throw new Error('Geen toegang (403). Waarschijnlijk: je account staat niet op de User Management-lijst van de app, de app-eigenaar heeft geen Premium, of er ontbreekt een scope.');
+    if(r.status>=500&&a<3){await new Promise(res=>setTimeout(res,2000*(a+1)));continue}
+    const m={400:'Ongeldige aanvraag',401:'Niet ingelogd',404:'Niet gevonden'}[r.status]||('Fout '+r.status);
+    throw new Error(m+': '+((typeof err==='object'&&err.message)||'geen details'));
+  }
+}
+function matches(tr,composer,terms){
+  const names=(tr.artists||[]).map(a=>a.name).join(' '),all=norm(names+' '+tr.name+' '+(tr.album?.name||'')),work=norm(tr.name+' '+(tr.album?.name||''));
+  return all.includes(norm(composer))&&(terms||[]).every(t=>work.includes(norm(t)));
+}
+
+// ---- stap 1: zoeken
+async function zoek(){
+  spec=parseSpec();const scopes=scopesFor(spec);
+  await getToken(scopes);
+  $('zoek').disabled=true;found=[];
+  for(const [i,it] of spec.items.entries()){
+    status('Zoeken '+(i+1)+' van '+spec.items.length+'…');
+    const composer=it.composer_match||it.composer.split(' ').pop();
+    const res=await api('GET','/search',{params:{q:it.query.slice(0,250),type:'track',limit:10},scopes});
+    const tr=(res.tracks?.items||[]).find(t=>t&&t.uri&&matches(t,composer,it.match_terms));
+    found.push({it,tr});
+  }
+  render();
+  const n=found.filter(f=>f.tr).length;
+  status(n+' van '+spec.items.length+' gevonden.');
+  $('zoek').disabled=false;
+}
+function render(){
+  $('plNaam').textContent=spec.name;
+  $('items').innerHTML=found.map((f,i)=>`<li><input type="checkbox" id="c${i}" ${f.tr?'checked':'disabled'} aria-label="${esc(f.it.work)}"><label for="c${i}" style="margin:0;font-weight:400"><span class="w">${esc(f.it.composer)} · ${esc(f.it.work)}</span><br>${f.tr?`<span class="t">${esc(f.tr.name)} · ${esc((f.tr.artists||[]).map(a=>a.name).join(', '))} · <a href="${esc(f.tr.external_urls?.spotify||'#')}" rel="noopener">Open in Spotify</a></span>`:'<span class="t no">Niet gevonden</span>'}</label></li>`).join('');
+  $('result').textContent='';$('maak').disabled=false;$('resSec').hidden=false;
+}
+
+// ---- stap 2: aanmaken
+async function maak(){
+  const scopes=scopesFor(spec);
+  const uris=[...new Set(found.filter((f,i)=>f.tr&&$('c'+i).checked).map(f=>f.tr.uri))];
+  if(!uris.length){status('Niets geselecteerd.');return}
+  $('maak').disabled=true;status('Playlist aanmaken…');
+  const pl=await api('POST','/me/playlists',{body:{name:spec.name.slice(0,100),description:(spec.description||'').slice(0,300),public:!!spec.public},scopes});
+  for(let i=0;i<uris.length;i+=100)await api('POST','/playlists/'+pl.id+'/items',{body:{uris:uris.slice(i,i+100)},scopes});
+  const url=pl.external_urls?.spotify;
+  $('result').innerHTML=`${uris.length} tracks toegevoegd. ${url?`<a href="${esc(url)}" rel="noopener">Open playlist in Spotify</a>`:''}`;
+  status('Klaar.');
+}
+
+const run=fn=>async()=>{try{await fn()}catch(e){status(e.message);$('zoek').disabled=false;$('maak').disabled=false}};
+$('zoek').addEventListener('click',run(zoek));
+$('maak').addEventListener('click',run(maak));
+
+// ---- terugkomst van login
+run(async()=>{
+  if(await handleCallback()&&sess.get('sp_auto')){sess.del('sp_auto');await zoek()}
+})();
+}
+</script>
+</body>
+</html>
