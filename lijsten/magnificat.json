@@ -1,0 +1,331 @@
+{
+ "name": "Magnificat: mijn ziel maakt groot de Heer",
+ "description": "De lofzang van Maria door tien eeuwen, in het Latijn, Engels, Duits en Kerkslavisch. Van gregoriaans en Palestrina via Schütz en Bach naar de Anglicaanse evensong, Rachmaninov en Pärt, en tot slot Taizé, folk en nieuwe koormuziek.",
+ "public": false,
+ "items": [
+  {
+   "composer": "Gregoriaans",
+   "work": "Magnificat, tonus peregrinus",
+   "query": "Magnificat tonus peregrinus gregorian chant",
+   "match_terms": [
+    "Magnificat"
+   ],
+   "composer_match": "Magnificat"
+  },
+  {
+   "composer": "Guillaume Dufay",
+   "work": "Magnificat octavi toni",
+   "query": "Dufay Magnificat octavi toni",
+   "match_terms": [
+    "Magnificat"
+   ]
+  },
+  {
+   "composer": "John Taverner",
+   "work": "Magnificat a 6",
+   "query": "Taverner Magnificat six voices",
+   "match_terms": [
+    "Magnificat"
+   ]
+  },
+  {
+   "composer": "Orlande de Lassus",
+   "work": "Magnificat octavi toni",
+   "query": "Lassus Magnificat octavi toni",
+   "match_terms": [
+    "Magnificat"
+   ],
+   "composer_match": "Lass"
+  },
+  {
+   "composer": "Giovanni Pierluigi da Palestrina",
+   "work": "Magnificat primi toni (8 st.)",
+   "query": "Palestrina Magnificat primi toni",
+   "match_terms": [
+    "Magnificat"
+   ]
+  },
+  {
+   "composer": "Tomás Luis de Victoria",
+   "work": "Magnificat primi toni",
+   "query": "Victoria Magnificat primi toni",
+   "match_terms": [
+    "Magnificat"
+   ]
+  },
+  {
+   "composer": "William Byrd",
+   "work": "Magnificat uit de Great Service",
+   "query": "Byrd Great Service Magnificat",
+   "match_terms": [
+    "Magnificat"
+   ]
+  },
+  {
+   "composer": "Giovanni Gabrieli",
+   "work": "Magnificat a 12",
+   "query": "Gabrieli Magnificat",
+   "match_terms": [
+    "Magnificat"
+   ]
+  },
+  {
+   "composer": "Claudio Monteverdi",
+   "work": "Magnificat a 7 (Vespro della Beata Vergine)",
+   "query": "Monteverdi Vespro della Beata Vergine Magnificat",
+   "match_terms": [
+    "Magnificat"
+   ]
+  },
+  {
+   "composer": "Orlando Gibbons",
+   "work": "Magnificat (Short Service)",
+   "query": "Gibbons Short Service Magnificat",
+   "match_terms": [
+    "Magnificat"
+   ]
+  },
+  {
+   "composer": "Heinrich Schütz",
+   "work": "Meine Seele erhebt den Herren SWV 494",
+   "query": "Schütz Deutsches Magnificat SWV 494",
+   "match_terms": [
+    "494"
+   ]
+  },
+  {
+   "composer": "Heinrich Schütz",
+   "work": "Meine Seele erhebt den Herren SWV 344",
+   "query": "Schütz Meine Seele erhebt den Herren SWV 344",
+   "match_terms": [
+    "344"
+   ]
+  },
+  {
+   "composer": "Marc-Antoine Charpentier",
+   "work": "Magnificat H 73",
+   "query": "Charpentier Magnificat H 73",
+   "match_terms": [
+    "73"
+   ]
+  },
+  {
+   "composer": "Henry Purcell",
+   "work": "Magnificat in g, Z 231",
+   "query": "Purcell Magnificat G minor Z 231",
+   "match_terms": [
+    "Magnificat"
+   ]
+  },
+  {
+   "composer": "Johann Pachelbel",
+   "work": "Magnificat in C",
+   "query": "Pachelbel Magnificat",
+   "match_terms": [
+    "Magnificat"
+   ]
+  },
+  {
+   "composer": "Johann Kuhnau",
+   "work": "Magnificat in C",
+   "query": "Kuhnau Magnificat",
+   "match_terms": [
+    "Magnificat"
+   ]
+  },
+  {
+   "composer": "Antonio Vivaldi",
+   "work": "Magnificat RV 610",
+   "query": "Vivaldi Magnificat RV 610",
+   "match_terms": [
+    "Magnificat"
+   ]
+  },
+  {
+   "composer": "Jan Dismas Zelenka",
+   "work": "Magnificat in D, ZWV 108",
+   "query": "Zelenka Magnificat ZWV 108",
+   "match_terms": [
+    "Magnificat"
+   ]
+  },
+  {
+   "composer": "Johann Sebastian Bach",
+   "work": "Magnificat BWV 243, openingskoor",
+   "query": "Bach Magnificat BWV 243 Magnificat anima mea",
+   "match_terms": [
+    "243"
+   ]
+  },
+  {
+   "composer": "Johann Sebastian Bach",
+   "work": "Meine Seel erhebt den Herren BWV 10, openingskoor",
+   "query": "Bach Meine Seel erhebt den Herren BWV 10",
+   "match_terms": [
+    "10"
+   ]
+  },
+  {
+   "composer": "Johann Sebastian Bach",
+   "work": "Meine Seele erhebt den Herren BWV 648",
+   "query": "Bach Meine Seele erhebt den Herren BWV 648",
+   "match_terms": [
+    "648"
+   ]
+  },
+  {
+   "composer": "Francesco Durante",
+   "work": "Magnificat in Bes",
+   "query": "Durante Magnificat",
+   "match_terms": [
+    "Magnificat"
+   ]
+  },
+  {
+   "composer": "Carl Philipp Emanuel Bach",
+   "work": "Magnificat Wq 215",
+   "query": "C.P.E. Bach Magnificat Wq 215",
+   "match_terms": [
+    "Magnificat"
+   ],
+   "composer_match": "Emanuel"
+  },
+  {
+   "composer": "Wolfgang Amadeus Mozart",
+   "work": "Magnificat uit Vesperae solennes de confessore KV 339",
+   "query": "Mozart Vesperae solennes de confessore K 339 Magnificat",
+   "match_terms": [
+    "Magnificat"
+   ]
+  },
+  {
+   "composer": "Franz Schubert",
+   "work": "Magnificat D 486",
+   "query": "Schubert Magnificat D 486",
+   "match_terms": [
+    "Magnificat"
+   ]
+  },
+  {
+   "composer": "Felix Mendelssohn",
+   "work": "Mein Herz erhebet Gott, den Herrn op. 69 nr. 3",
+   "query": "Mendelssohn Mein Herz erhebet Gott den Herrn",
+   "match_terms": [
+    "Herz"
+   ]
+  },
+  {
+   "composer": "Anton Bruckner",
+   "work": "Magnificat WAB 24",
+   "query": "Bruckner Magnificat WAB 24",
+   "match_terms": [
+    "Magnificat"
+   ]
+  },
+  {
+   "composer": "Charles Villiers Stanford",
+   "work": "Magnificat in G, op. 81",
+   "query": "Stanford Magnificat in G",
+   "match_terms": [
+    "Magnificat"
+   ]
+  },
+  {
+   "composer": "Sergej Rachmaninov",
+   "work": "Vespers op. 37 nr. 11, Velichit dusha moya Gospoda",
+   "query": "Rachmaninov Vespers Velichit dusha moya",
+   "match_terms": [],
+   "composer_match": "Rachmaninov"
+  },
+  {
+   "composer": "Charles Wood",
+   "work": "Magnificat in F",
+   "query": "Charles Wood Magnificat in F",
+   "match_terms": [
+    "Magnificat"
+   ]
+  },
+  {
+   "composer": "George Dyson",
+   "work": "Magnificat in D",
+   "query": "Dyson Magnificat in D",
+   "match_terms": [
+    "Magnificat"
+   ]
+  },
+  {
+   "composer": "Herbert Howells",
+   "work": "Magnificat Collegium Regale",
+   "query": "Howells Collegium Regale Magnificat",
+   "match_terms": [
+    "Magnificat"
+   ]
+  },
+  {
+   "composer": "Michael Tippett",
+   "work": "Magnificat (Collegium Sancti Johannis Cantabrigiense)",
+   "query": "Tippett Magnificat Collegium Sancti Johannis",
+   "match_terms": [
+    "Magnificat"
+   ]
+  },
+  {
+   "composer": "Krzysztof Penderecki",
+   "work": "Magnificat",
+   "query": "Penderecki Magnificat",
+   "match_terms": [
+    "Magnificat"
+   ]
+  },
+  {
+   "composer": "Arvo Pärt",
+   "work": "Magnificat",
+   "query": "Pärt Magnificat",
+   "match_terms": [
+    "Magnificat"
+   ]
+  },
+  {
+   "composer": "John Tavener",
+   "work": "Magnificat (Collegium Regale)",
+   "query": "Tavener Magnificat Collegium Regale",
+   "match_terms": [
+    "Magnificat"
+   ]
+  },
+  {
+   "composer": "John Rutter",
+   "work": "Magnificat, eerste deel",
+   "query": "Rutter Magnificat anima mea",
+   "match_terms": [
+    "Magnificat"
+   ]
+  },
+  {
+   "composer": "Jacques Berthier",
+   "work": "Magnificat (Taizé)",
+   "query": "Taizé Magnificat canon",
+   "match_terms": [
+    "Magnificat"
+   ],
+   "composer_match": "Taiz"
+  },
+  {
+   "composer": "Rory Cooney",
+   "work": "Canticle of the Turning",
+   "query": "Canticle of the Turning Rory Cooney",
+   "match_terms": [
+    "Turning"
+   ],
+   "composer_match": "Turning"
+  },
+  {
+   "composer": "Kim André Arnesen",
+   "work": "Magnificat",
+   "query": "Arnesen Magnificat",
+   "match_terms": [
+    "Magnificat"
+   ]
+  }
+ ]
+}
