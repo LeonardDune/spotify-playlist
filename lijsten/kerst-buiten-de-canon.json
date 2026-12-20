@@ -1,0 +1,807 @@
+{
+ "name": "Kerst buiten de canon",
+ "description": "80 klassieke kerstwerken van minder gespeelde componisten, grofweg chronologisch. Geen overlap met Kerst zonder Sky Radio.",
+ "public": false,
+ "items": [
+  {
+   "composer": "Pérotin",
+   "work": "Viderunt omnes",
+   "query": "Viderunt omnes Perotin",
+   "match_terms": [
+    "Viderunt"
+   ],
+   "composer_match": "Perotin",
+   "uri": "spotify:track:6IkVXn7qBOJBvgEYu2lI68"
+  },
+  {
+   "composer": "Guillaume Dufay",
+   "work": "Conditor alme siderum",
+   "query": "Conditor alme siderum Dufay",
+   "match_terms": [
+    "Conditor"
+   ],
+   "composer_match": "Dufay",
+   "uri": "spotify:track:2vDt9J2lXKQiiWKvneZDtR"
+  },
+  {
+   "composer": "Jean Mouton",
+   "work": "Noe noe psallite",
+   "query": "Noe psallite Mouton",
+   "match_terms": [
+    "psallite"
+   ],
+   "composer_match": "Mouton",
+   "uri": "spotify:track:6FFoOcFkDkOTPG5DIYNcaW"
+  },
+  {
+   "composer": "Jacobus Clemens non Papa",
+   "work": "Missa Pastores quidnam vidistis, Kyrie",
+   "query": "Missa Pastores quidnam vidistis Kyrie Clemens",
+   "match_terms": [
+    "Missa"
+   ],
+   "composer_match": "Clemens",
+   "uri": "spotify:track:2dizYGadiuvxizhqzk0caN"
+  },
+  {
+   "composer": "Cristóbal de Morales",
+   "work": "Pastores dicite, quidnam vidistis",
+   "query": "Pastores dicite Morales",
+   "match_terms": [
+    "Pastores"
+   ],
+   "composer_match": "Morales",
+   "uri": "spotify:track:1IjQUpc8n6FC3Rs5625SQv"
+  },
+  {
+   "composer": "Francisco Guerrero",
+   "work": "Pastores loquebantur",
+   "query": "Pastores loquebantur Guerrero",
+   "match_terms": [
+    "Pastores"
+   ],
+   "composer_match": "Guerrero",
+   "uri": "spotify:track:1KLpP4yV9W5bAeqen4wiDk"
+  },
+  {
+   "composer": "Orlande de Lassus",
+   "work": "Resonet in laudibus",
+   "query": "Resonet in laudibus Lassus",
+   "match_terms": [
+    "Resonet"
+   ],
+   "composer_match": "Lassus",
+   "uri": "spotify:track:1ecYjbMjUZXl58j0NrorGt"
+  },
+  {
+   "composer": "John Sheppard",
+   "work": "Verbum caro factum est",
+   "query": "Verbum caro Sheppard",
+   "match_terms": [
+    "Verbum"
+   ],
+   "composer_match": "Sheppard",
+   "uri": "spotify:track:3mjxnKmStfTITNT9HWFUBa"
+  },
+  {
+   "composer": "Thomas Tallis",
+   "work": "Missa Puer natus est nobis, Gloria",
+   "query": "Missa Puer natus est Tallis",
+   "match_terms": [
+    "Missa"
+   ],
+   "composer_match": "Tallis",
+   "uri": "spotify:track:4nZNqWjoDIIgqQaPphTLwx"
+  },
+  {
+   "composer": "William Byrd",
+   "work": "Lullaby, my sweet little baby",
+   "query": "Lullaby my sweet little baby Byrd",
+   "match_terms": [
+    "Lullaby"
+   ],
+   "composer_match": "Byrd",
+   "uri": "spotify:track:3xIp6yHHTA1152Nb8QcYaX"
+  },
+  {
+   "composer": "Hans Leo Hassler",
+   "work": "Verbum caro factum est",
+   "query": "Verbum caro factum est Hassler",
+   "match_terms": [
+    "Verbum"
+   ],
+   "composer_match": "Hassler",
+   "uri": "spotify:track:1CEdlBjW1VdCdZsiKDy9tb"
+  },
+  {
+   "composer": "Jacobus Gallus",
+   "work": "Mirabile mysterium",
+   "query": "Mirabile mysterium Gallus",
+   "match_terms": [
+    "Mirabile"
+   ],
+   "composer_match": "Gallus",
+   "uri": "spotify:track:6p6zdeDTiPd9BQjZhav76H"
+  },
+  {
+   "composer": "Hieronymus Praetorius",
+   "work": "Joseph, lieber Joseph mein",
+   "query": "Joseph lieber Joseph mein Hieronymus Praetorius",
+   "match_terms": [
+    "Joseph"
+   ],
+   "composer_match": "Hieronymus Praetorius",
+   "uri": "spotify:track:0i0E63WH1GxjE90qcT6cBl"
+  },
+  {
+   "composer": "Johannes Eccard",
+   "work": "Übers Gebirg Maria geht",
+   "query": "Übers Gebirg Maria geht Eccard",
+   "match_terms": [
+    "Übers"
+   ],
+   "composer_match": "Eccard",
+   "uri": "spotify:track:5xeZKfoYNkRxaOWdGL3bNy"
+  },
+  {
+   "composer": "Samuel Scheidt",
+   "work": "Puer natus in Bethlehem",
+   "query": "Puer natus in Bethlehem Scheidt",
+   "match_terms": [
+    "Puer"
+   ],
+   "composer_match": "Scheidt",
+   "uri": "spotify:track:3k21IvLu3lv0yHvELlZzm3"
+  },
+  {
+   "composer": "Johann Hermann Schein",
+   "work": "Vom Himmel hoch",
+   "query": "Vom Himmel hoch Schein",
+   "match_terms": [
+    "Himmel"
+   ],
+   "composer_match": "Schein",
+   "uri": "spotify:track:4VV2GMwbVtfIMN7xXbe2ly"
+  },
+  {
+   "composer": "Andreas Hammerschmidt",
+   "work": "Machet die Tore weit",
+   "query": "Machet die Tore weit Hammerschmidt",
+   "match_terms": [
+    "Machet"
+   ],
+   "composer_match": "Hammerschmidt",
+   "uri": "spotify:track:0PQ9fSQ1PstHdHobza8WZa"
+  },
+  {
+   "composer": "Gaspar Fernandes",
+   "work": "Xicochi conetzintle",
+   "query": "Xicochi Fernandes",
+   "match_terms": [
+    "Xicochi"
+   ],
+   "composer_match": "Fernandes",
+   "uri": "spotify:track:5oMZVjSfYnkEZtNEGMMp0T"
+  },
+  {
+   "composer": "Juan Gutiérrez de Padilla",
+   "work": "Las estrellas se ríen",
+   "query": "estrellas se rien Padilla",
+   "match_terms": [
+    "estrellas"
+   ],
+   "composer_match": "Padilla",
+   "uri": "spotify:track:1n3cmFEWzxSPzEGHmOX3I9"
+  },
+  {
+   "composer": "Juan de Araujo",
+   "work": "Los coflades de la estleya",
+   "query": "coflades Araujo",
+   "match_terms": [
+    "coflades"
+   ],
+   "composer_match": "Araujo",
+   "uri": "spotify:track:5ilWD1oVzMc5eutFxg5ySs"
+  },
+  {
+   "composer": "Johann Heinrich Schmelzer",
+   "work": "Sonata Natalitia",
+   "query": "Natalitia Schmelzer",
+   "match_terms": [
+    "Natalitia"
+   ],
+   "composer_match": "Schmelzer",
+   "uri": "spotify:track:2EGM6uqeom7WUEiIlKIcgp"
+  },
+  {
+   "composer": "Johann Pachelbel",
+   "work": "Vom Himmel hoch, da komm ich her",
+   "query": "Vom Himmel hoch Pachelbel",
+   "match_terms": [
+    "Himmel"
+   ],
+   "composer_match": "Pachelbel",
+   "uri": "spotify:track:1GVZI4q3RSmvbIWowLok8G"
+  },
+  {
+   "composer": "Heinrich Ignaz Franz Biber",
+   "work": "Rozenkranssonate nr. 3, De geboorte",
+   "query": "Biber Rosary Sonata No. 3 Nativity",
+   "match_terms": [
+    "Rosary"
+   ],
+   "composer_match": "Biber",
+   "uri": "spotify:track:6MJSi3JHnXhgiiMfbcPn9k"
+  },
+  {
+   "composer": "Johann Schelle",
+   "work": "Actus musicus auf Weyh-Nachten",
+   "query": "Actus musicus Weihnachten Schelle",
+   "match_terms": [
+    "Actus"
+   ],
+   "composer_match": "Schelle",
+   "uri": "spotify:track:60yrteQTxggt4Hy5wzO098"
+  },
+  {
+   "composer": "Johann Kuhnau",
+   "work": "Magnificat in C",
+   "query": "Magnificat Kuhnau",
+   "match_terms": [
+    "Magnificat"
+   ],
+   "composer_match": "Kuhnau",
+   "uri": "spotify:track:2KRC1uwMO0h326hIn96WJO"
+  },
+  {
+   "composer": "Michel-Richard de Lalande",
+   "work": "Symphonies des Noëls",
+   "query": "Symphonies des Noëls Lalande",
+   "match_terms": [
+    "Symphonies"
+   ],
+   "composer_match": "Lalande",
+   "uri": "spotify:track:1tFBcXJ5pVM9HBJreYj4nE"
+  },
+  {
+   "composer": "Nicolas Lebègue",
+   "work": "Noël: Une vierge pucelle",
+   "query": "Une vierge pucelle Lebègue",
+   "match_terms": [
+    "vierge"
+   ],
+   "composer_match": "Lebègue",
+   "uri": "spotify:track:4aSkzXAnZJWhFZpeTt73n9"
+  },
+  {
+   "composer": "Jean-François Dandrieu",
+   "work": "Noël: Joseph est bien marié",
+   "query": "Joseph est bien marié Dandrieu",
+   "match_terms": [
+    "Joseph"
+   ],
+   "composer_match": "Dandrieu",
+   "uri": "spotify:track:6PHtORFRdgis3ForjIE2fn"
+  },
+  {
+   "composer": "Claude-Bénigne Balbastre",
+   "work": "Noël: Joseph revenant un jour",
+   "query": "Joseph revenant Balbastre",
+   "match_terms": [
+    "Joseph"
+   ],
+   "composer_match": "Balbastre",
+   "uri": "spotify:track:2m428Q0WdH9E4wNX49rB6D"
+  },
+  {
+   "composer": "Michel Corrette",
+   "work": "Concerto de Noëls nr. 2",
+   "query": "Corrette Concerto de Noëls",
+   "match_terms": [
+    "Concerto"
+   ],
+   "composer_match": "Corrette",
+   "uri": "spotify:track:5GM7Fgx5sZQh74TFhFMrWA"
+  },
+  {
+   "composer": "Alessandro Scarlatti",
+   "work": "Cantata pastorale per la Natività",
+   "query": "Cantata pastorale per la natività Alessandro Scarlatti",
+   "match_terms": [
+    "Cantata"
+   ],
+   "composer_match": "Alessandro Scarlatti",
+   "uri": "spotify:track:5coCYvZmb7IxQPKGgK5VSy"
+  },
+  {
+   "composer": "Domenico Scarlatti",
+   "work": "Sonate K. 513, Pastorale",
+   "query": "K. 513 Domenico Scarlatti",
+   "match_terms": [
+    "513"
+   ],
+   "composer_match": "Domenico Scarlatti",
+   "uri": "spotify:track:5wA0neIoeZWJkzEvZR3Hl8"
+  },
+  {
+   "composer": "Bernardo Pasquini",
+   "work": "Pastorale",
+   "query": "Pasquini Pastorale",
+   "match_terms": [
+    "Pastorale"
+   ],
+   "composer_match": "Pasquini",
+   "uri": "spotify:track:7b7VU2OdBHplLZjXzV4KTM"
+  },
+  {
+   "composer": "Domenico Zipoli",
+   "work": "Pastorale",
+   "query": "Zipoli Pastorale",
+   "match_terms": [
+    "Pastorale"
+   ],
+   "composer_match": "Zipoli",
+   "uri": "spotify:track:1mQ0xw2JyL0HpEGk2k9wGJ"
+  },
+  {
+   "composer": "Giuseppe Sammartini",
+   "work": "Concerto grosso op. 5 nr. 6, Pastorale",
+   "query": "Sammartini Concerto grosso Op. 5 No. 6 Pastorale",
+   "match_terms": [
+    "Concerto"
+   ],
+   "composer_match": "Sammartini",
+   "uri": "spotify:track:1bzETUYEZhmsQ3sa3xEKvJ"
+  },
+  {
+   "composer": "Gaetano Maria Schiassi",
+   "work": "Sinfonia pastorale per il Santissimo Natale",
+   "query": "Schiassi Pastorale",
+   "match_terms": [
+    "Pastorale"
+   ],
+   "composer_match": "Schiassi",
+   "uri": "spotify:track:5Vc7HuQAuJHclZde9Ecyo9"
+  },
+  {
+   "composer": "Johann Christoph Pez",
+   "work": "Concerto pastorale",
+   "query": "Pez Concerto pastorale",
+   "match_terms": [
+    "Concerto"
+   ],
+   "composer_match": "Pez",
+   "uri": "spotify:track:5Ne61diFqQt5r5lXbKXSK2"
+  },
+  {
+   "composer": "Johann Valentin Rathgeber",
+   "work": "Pastorella",
+   "query": "Rathgeber Pastorella",
+   "match_terms": [
+    "Pastorella"
+   ],
+   "composer_match": "Rathgeber",
+   "uri": "spotify:track:497dk4IUw3Zv8QJgHsWX3a"
+  },
+  {
+   "composer": "Gregor Joseph Werner",
+   "work": "Pastorella",
+   "query": "Werner Pastorella",
+   "match_terms": [
+    "Pastorella"
+   ],
+   "composer_match": "Werner",
+   "uri": "spotify:track:378pDJxQGbPXpq9vuPpxqe"
+  },
+  {
+   "composer": "Gottfried August Homilius",
+   "work": "Die Freude der Hirten über die Geburt Jesu",
+   "query": "Homilius Die Freude der Hirten",
+   "match_terms": [
+    "Freude"
+   ],
+   "composer_match": "Homilius",
+   "uri": "spotify:track:5m3q4mewEjQLNb7xyw102v"
+  },
+  {
+   "composer": "Jakub Jan Ryba",
+   "work": "Česká mše vánoční, slotkoor",
+   "query": "Ryba Czech Christmas Mass",
+   "match_terms": [
+    "Czech"
+   ],
+   "composer_match": "Ryba",
+   "uri": "spotify:track:787BDacVRwCndLDGIpRdiH"
+  },
+  {
+   "composer": "Heinrich von Herzogenberg",
+   "work": "Die Geburt Christi",
+   "query": "Herzogenberg Die Geburt Christi",
+   "match_terms": [
+    "Geburt"
+   ],
+   "composer_match": "Herzogenberg",
+   "uri": "spotify:track:0ShZsvMigLcP6GTu2a7Rq4"
+  },
+  {
+   "composer": "Alexandre Guilmant",
+   "work": "Noël alsacien",
+   "query": "Guilmant Noel alsacien",
+   "match_terms": [
+    "Noel"
+   ],
+   "composer_match": "Guilmant",
+   "uri": "spotify:track:3xBVwOgmZwmwyE0rt73CTt"
+  },
+  {
+   "composer": "Augusta Holmès",
+   "work": "Trois anges sont venus ce soir",
+   "query": "Trois anges sont venus ce soir Holmès",
+   "match_terms": [
+    "Trois"
+   ],
+   "composer_match": "Holmès",
+   "uri": "spotify:track:6bLy5pd504CS0zae1SN7kw"
+  },
+  {
+   "composer": "Claude Debussy",
+   "work": "Noël des enfants qui n'ont plus de maisons",
+   "query": "Noël des enfants qui n'ont plus de maisons Debussy",
+   "match_terms": [
+    "Noël"
+   ],
+   "composer_match": "Debussy",
+   "uri": "spotify:track:6TP2mYG061G7TlD592TC7o"
+  },
+  {
+   "composer": "Lorenzo Perosi",
+   "work": "Il Natale del Redentore, deel I",
+   "query": "Perosi Il natale del Redentore",
+   "match_terms": [
+    "natale"
+   ],
+   "composer_match": "Perosi",
+   "uri": "spotify:track:3xPqEGK47K3aQEIptScrIK"
+  },
+  {
+   "composer": "Gustaf Nordqvist",
+   "work": "Jul, jul, strålande jul",
+   "query": "Jul jul strålande jul Nordqvist",
+   "match_terms": [
+    "strålande"
+   ],
+   "composer_match": "Nordqvist",
+   "uri": "spotify:track:4cZbya5p65etHNwi9iXiAj"
+  },
+  {
+   "composer": "Arnold Schönberg",
+   "work": "Weihnachtsmusik",
+   "query": "Schoenberg Weihnachtsmusik",
+   "match_terms": [
+    "Weihnachtsmusik"
+   ],
+   "composer_match": "Schoenberg",
+   "uri": "spotify:track:6sivLIOPHt7HrXVWrYmq97"
+  },
+  {
+   "composer": "Charles Ives",
+   "work": "A Christmas Carol",
+   "query": "Ives A Christmas Carol",
+   "match_terms": [
+    "Christmas"
+   ],
+   "composer_match": "Ives",
+   "uri": "spotify:track:5ixv5xT3ANknvkB9mGfAHD"
+  },
+  {
+   "composer": "Béla Bartók",
+   "work": "Roemeense kerstliederen (Colinde)",
+   "query": "Romanian Christmas Carols Bartók",
+   "match_terms": [
+    "Romanian"
+   ],
+   "composer_match": "Bartók",
+   "uri": "spotify:track:46Wt69nKg3ByIEj1SzL8gn"
+  },
+  {
+   "composer": "Zoltán Kodály",
+   "work": "Karácsonyi pásztortánc",
+   "query": "Kodály Christmas Dance of the Shepherds",
+   "match_terms": [
+    "Christmas"
+   ],
+   "composer_match": "Kodály",
+   "uri": "spotify:track:4T60U7iDaL02ZpHpRxQQgX"
+  },
+  {
+   "composer": "Zoltán Kodály",
+   "work": "Adventi ének",
+   "query": "Adventi Kodály",
+   "match_terms": [
+    "Adventi"
+   ],
+   "composer_match": "Kodály",
+   "uri": "spotify:track:72jnjs47gxXnkoiFXUwv79"
+  },
+  {
+   "composer": "Marcel Dupré",
+   "work": "Variations sur un Noël op. 20",
+   "query": "Variations sur un Noël Dupré",
+   "match_terms": [
+    "Variations"
+   ],
+   "composer_match": "Dupré",
+   "uri": "spotify:track:4HWtdqnvBD2nhcdruNtFpy"
+  },
+  {
+   "composer": "Jean Langlais",
+   "work": "La Nativité",
+   "query": "Langlais La Nativité",
+   "match_terms": [
+    "Nativité"
+   ],
+   "composer_match": "Langlais",
+   "uri": "spotify:track:1ZVckhxWDAzlAKj8AJUltq"
+  },
+  {
+   "composer": "Harold Darke",
+   "work": "In the Bleak Midwinter",
+   "query": "Darke In the Bleak Midwinter",
+   "match_terms": [
+    "Bleak"
+   ],
+   "composer_match": "Darke",
+   "uri": "spotify:track:5bzcOvH44AGWMae2OA6X3e"
+  },
+  {
+   "composer": "Boris Ord",
+   "work": "Adam lay ybounden",
+   "query": "Adam lay ybounden Ord",
+   "match_terms": [
+    "Adam"
+   ],
+   "composer_match": "Ord",
+   "uri": "spotify:track:0KX7KVENZbecxCEA7ukVIz"
+  },
+  {
+   "composer": "Hugo Distler",
+   "work": "Die Weihnachtsgeschichte op. 10",
+   "query": "Distler Weihnachtsgeschichte",
+   "match_terms": [
+    "Weihnachtsgeschichte"
+   ],
+   "composer_match": "Distler",
+   "uri": "spotify:track:54Edz7ZcFoWC3jd1iSnWhK"
+  },
+  {
+   "composer": "Frank Martin",
+   "work": "Le Mystère de la Nativité",
+   "query": "Frank Martin Mystère de la Nativité",
+   "match_terms": [
+    "Nativit"
+   ],
+   "composer_match": "Martin",
+   "uri": "spotify:track:6ELUJPESslX6cjRYHGbdzA"
+  },
+  {
+   "composer": "Joaquín Rodrigo",
+   "work": "Pastorcillo santo",
+   "query": "Rodrigo Pastorcillo santo",
+   "match_terms": [
+    "Pastorcillo"
+   ],
+   "composer_match": "Rodrigo",
+   "uri": "spotify:track:3TQA5fS6n48eZadEubTGNd"
+  },
+  {
+   "composer": "Richard Runciman Terry",
+   "work": "Myn Lyking",
+   "query": "Myn lyking Terry",
+   "match_terms": [
+    "lyking"
+   ],
+   "composer_match": "Terry",
+   "uri": "spotify:track:0XQ8QxOXfOUyPRx0PEnmrw"
+  },
+  {
+   "composer": "Gerald Finzi",
+   "work": "In terra pax",
+   "query": "Finzi In terra pax",
+   "match_terms": [
+    "terra"
+   ],
+   "composer_match": "Finzi",
+   "uri": "spotify:track:3a5h0yjCrZ5fMFlAa0Z22D"
+  },
+  {
+   "composer": "William Walton",
+   "work": "What Cheer?",
+   "query": "What Cheer Walton",
+   "match_terms": [
+    "What"
+   ],
+   "composer_match": "Walton",
+   "uri": "spotify:track:7bwsvWSgNxgNuBxa8JszlM"
+  },
+  {
+   "composer": "John Gardner",
+   "work": "Tomorrow Shall Be My Dancing Day",
+   "query": "Tomorrow shall be my dancing day Gardner",
+   "match_terms": [
+    "Tomorrow"
+   ],
+   "composer_match": "Gardner",
+   "uri": "spotify:track:5ZpTyVARCplDDK6vn2ZASG"
+  },
+  {
+   "composer": "Samuel Barber",
+   "work": "Die Natali",
+   "query": "Barber Die Natali",
+   "match_terms": [
+    "Natali"
+   ],
+   "composer_match": "Barber",
+   "uri": "spotify:track:0T3gsRIMuhm7nFhUPDqHc0"
+  },
+  {
+   "composer": "Gian Carlo Menotti",
+   "work": "Amahl and the Night Visitors",
+   "query": "Amahl and the Night Visitors Menotti",
+   "match_terms": [
+    "Amahl"
+   ],
+   "composer_match": "Menotti",
+   "uri": "spotify:track:1h4xvbXBJqFBIjvQQbZZap"
+  },
+  {
+   "composer": "Elizabeth Poston",
+   "work": "Jesus Christ the Apple Tree",
+   "query": "Jesus Christ the Apple Tree Poston",
+   "match_terms": [
+    "Jesus"
+   ],
+   "composer_match": "Poston",
+   "uri": "spotify:track:0cVbF7gJjVjb8acJqjElsU"
+  },
+  {
+   "composer": "William Billings",
+   "work": "A Virgin Unspotted",
+   "query": "A Virgin Unspotted Billings",
+   "match_terms": [
+    "Virgin"
+   ],
+   "composer_match": "Billings",
+   "uri": "spotify:track:6on1h1nXJWIl4C4Zk0mLHu"
+  },
+  {
+   "composer": "Daniel Pinkham",
+   "work": "Christmas Cantata",
+   "query": "Pinkham Christmas Cantata",
+   "match_terms": [
+    "Christmas"
+   ],
+   "composer_match": "Pinkham",
+   "uri": "spotify:track:0TUea5N3ekHoCJEZQ05AYS"
+  },
+  {
+   "composer": "Kenneth Leighton",
+   "work": "Lully, lulla, thou little tiny child",
+   "query": "Leighton Lully lulla",
+   "match_terms": [
+    "Lully"
+   ],
+   "composer_match": "Leighton",
+   "uri": "spotify:track:2crO3yran9VhrdJjLZ66WI"
+  },
+  {
+   "composer": "William Mathias",
+   "work": "A Babe is Born",
+   "query": "Mathias A Babe is born",
+   "match_terms": [
+    "Babe"
+   ],
+   "composer_match": "Mathias",
+   "uri": "spotify:track:1RPuqThBj8XaTA2l5BPhBS"
+  },
+  {
+   "composer": "Judith Weir",
+   "work": "Illuminare, Jerusalem",
+   "query": "Illuminare Jerusalem Weir",
+   "match_terms": [
+    "Illuminare"
+   ],
+   "composer_match": "Weir",
+   "uri": "spotify:track:2ysMNKylOhFiXvKtsh0TTq"
+  },
+  {
+   "composer": "Jonathan Dove",
+   "work": "The Three Kings",
+   "query": "Dove The Three Kings",
+   "match_terms": [
+    "Three"
+   ],
+   "composer_match": "Dove",
+   "uri": "spotify:track:5F6Xd5IwcOb0rrD6i5ZhRk"
+  },
+  {
+   "composer": "Gabriel Jackson",
+   "work": "The Christ-child",
+   "query": "Gabriel Jackson Christ-child",
+   "match_terms": [
+    "Christ"
+   ],
+   "composer_match": "Jackson",
+   "uri": "spotify:track:64M10pMhTEGWKu7W8UJBNe"
+  },
+  {
+   "composer": "Thomas Adès",
+   "work": "The Fayrfax Carol",
+   "query": "Fayrfax Carol Adès",
+   "match_terms": [
+    "Fayrfax"
+   ],
+   "composer_match": "Adès",
+   "uri": "spotify:track:4pMNIB99t7meNapClpfkDW"
+  },
+  {
+   "composer": "Healey Willan (arr.)",
+   "work": "What is this lovely fragrance?",
+   "query": "What Is This Lovely Fragrance Willan Cambridge Singers",
+   "match_terms": [
+    "What"
+   ],
+   "composer_match": "Cambridge Singers",
+   "uri": "spotify:track:29GMn8YXLh05scFwYEE4Jj"
+  },
+  {
+   "composer": "Bob Chilcott",
+   "work": "The Shepherd's Carol",
+   "query": "Chilcott Shepherd's Carol",
+   "match_terms": [
+    "Shepherd's"
+   ],
+   "composer_match": "Chilcott",
+   "uri": "spotify:track:4k3gvfR1izvgLof2I2tbNN"
+  },
+  {
+   "composer": "Cecilia McDowall",
+   "work": "Of a Rose is al myn song",
+   "query": "McDowall Of a Rose",
+   "match_terms": [
+    "Rose"
+   ],
+   "composer_match": "McDowall",
+   "uri": "spotify:track:6VOFE4Oe7vSOt2oEgDj2N9"
+  },
+  {
+   "composer": "John Joubert",
+   "work": "There is no rose",
+   "query": "Joubert There is no rose",
+   "match_terms": [
+    "There"
+   ],
+   "composer_match": "Joubert",
+   "uri": "spotify:track:5lyeAYZpLW8chDDsBjXzEw"
+  },
+  {
+   "composer": "Richard Rodney Bennett",
+   "work": "Out of your sleep",
+   "query": "Bennett Out of your sleep",
+   "match_terms": [
+    "your"
+   ],
+   "composer_match": "Bennett",
+   "uri": "spotify:track:54DeyxVqfLxFfB1MjC1T4b"
+  },
+  {
+   "composer": "Paul Mealor",
+   "work": "A Spotless Rose",
+   "query": "Mealor Spotless Rose",
+   "match_terms": [
+    "Spotless"
+   ],
+   "composer_match": "Mealor",
+   "uri": "spotify:track:3YzuUVH3qctcD1M6UISrZu"
+  }
+ ]
+}
